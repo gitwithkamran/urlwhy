@@ -1,0 +1,13 @@
+{
+  "name": "urlwhy",
+  "version": "0.1.0",
+  "description": "Explain how a relative URL resolves against a base URL, and why: the trailing-slash and leading-slash traps, with the fix. Offline, zero dependencies.",
+  "bin": { "urlwhy": "bin/urlwhy.js" },
+  "main": "lib/urlwhy.js",
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["url", "relative-url", "base-url", "resolve", "webhook", "cli", "explain", "beginner"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/gitwithkamran/urlwhy.git" }
+}
